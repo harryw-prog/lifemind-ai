@@ -1,1 +1,1 @@
-# lifemind-ai
+<!DOCTYPE html>
